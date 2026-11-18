@@ -1,0 +1,6 @@
+"check","ok","detail"
+"parquet files = latest Zoltar forecasts",TRUE,"945 vs 945"
+"latest forecasts = Zoltar project page",TRUE,"945 vs 945"
+"elements in snapshot = Zoltar project page",TRUE,"76224 (all versions), 76224 (latest) vs 76224"
+"per file, converted + dropped = elements in the Zoltar JSON",TRUE,"76219 + 5 vs 76224"
+"per file, rows read back = rows written",TRUE,"641639 vs 641639"

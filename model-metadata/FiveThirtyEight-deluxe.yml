@@ -1,0 +1,18 @@
+team_name: FiveThirtyEight
+team_abbr: FiveThirtyEight
+model_name: FiveThirtyEight, Deluxe (national/state-level senatorial)
+model_abbr: deluxe
+description: FiveThirtyEight's Lite model for forecasting national/state-level senatorial
+  election targets. This model is based on polling data, fundraising, past voting
+  patterns, experts' ratings, etc. (i.e., Classic + experts' ratings)
+model_contributors: The team at FiveThirtyEight (https://projects.fivethirtyeight.com/2020-election-forecast/senate/)
+website_url: https://projects.fivethirtyeight.com/2020-election-forecast/senate/
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 432
+  abbreviation: 538_deluxe
+  url: https://zoltardata.com/model/432
+  license: cc-by-4.0
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    FiveThirtyEight does not maintain the data here.

@@ -1,0 +1,7 @@
+"target","zoltar_type","is_step_ahead","outcome_variable","description","cats","range"
+"popvote_win_dem","binary",FALSE,"popular vote win Democrats","popular vote win for Democrats","",""
+"ec_win_dem","nominal",FALSE,"Electoral College win Democrats","Electoral College win for Democrats","Dem win | Rep win | tie",""
+"voteshare_dem_twoparty","continuous",FALSE,"share of two-party (D/R) popular vote for Democrats","Share of two-party (D/R) popular vote for Democrats","","0 to 100"
+"ev_won_dem","continuous",FALSE,"number of electoral votes won by Democrats","number of electoral votes won by Democrats","","0 to 538"
+"senate_seats_won_dem","discrete",FALSE,"number of Senate seats won by Democrats","Number of Senate seats won by Democrats","","0 to 100"
+"senate_win_dem","binary",FALSE,"Senate win (control) for Democrats","Senate win (control) for Democrats","",""

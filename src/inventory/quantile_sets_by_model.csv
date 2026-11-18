@@ -1,0 +1,7 @@
+"model_abbr","target","n_elements","levels_per_element"
+"538_classic","senate_seats_won_dem",95,"3"
+"538_deluxe","senate_seats_won_dem",95,"3"
+"538_lite","senate_seats_won_dem",95,"3"
+"538_pp","ev_won_dem",155,"2"
+"economist","ev_won_dem",248,"5"
+"economist","voteshare_dem_twoparty",503,"3"

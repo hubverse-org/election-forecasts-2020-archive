@@ -1,0 +1,17 @@
+team_name: JHK
+team_abbr: JHK
+model_name: JHK
+model_abbr: model
+description: JHK's (https://projects.jhkforecasts.com/) model for presidential and
+  senatorial elections.
+model_contributors: Jack H. Kersting (@jhkersting)
+website_url: https://projects.jhkforecasts.com/
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 434
+  abbreviation: jhk
+  url: https://zoltardata.com/model/434
+  license: other
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    JHK Forecasts does not maintain the data here.

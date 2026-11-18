@@ -1,0 +1,11 @@
+"target","race","n_elements","locations","models","n_locations"
+"ec_win_dem","pres",655,"US","538_pp economist jhk",1
+"ev_won_dem","pres",810,"US","538_pp economist jhk",1
+"popvote_win_dem","pres",23692,"AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME ME-1 ME-2 MI MN MO MS MT NC ND NE NE-1 NE-2 NE-3 NH NJ NM NV NY OH OK OR PA RI SC SD TN TX US UT VA VT WA WI WV WY","538_pp economist jhk ourprogress",57
+"popvote_win_dem","sen",12825,"AK AL AR AZ CO DE GA IA ID IL KS KY LA MA ME MI MN MS MT NC NE NH NJ NM OK OR RI SC SD TN TX VA WV WY","538_classic 538_deluxe 538_lite jhk",34
+"popvote_win_dem","sen-sp",285,"GA","538_classic 538_deluxe 538_lite",1
+"senate_seats_won_dem","sen",285,"US","538_classic 538_deluxe 538_lite",1
+"senate_win_dem","sen",380,"US","538_classic 538_deluxe 538_lite jhk",1
+"voteshare_dem_twoparty","pres",24182,"AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME ME-1 ME-2 MI MN MO MS MT NC ND NE NE-1 NE-2 NE-3 NH NJ NM NV NY OH OK OR PA RI SC SD TN TX US UT VA VT WA WI WV WY","538_pp economist jhk ourprogress",57
+"voteshare_dem_twoparty","sen",12825,"AK AL AR AZ CO DE GA IA ID IL KS KY LA MA ME MI MN MS MT NC NE NH NJ NM OK OR RI SC SD TN TX VA WV WY","538_classic 538_deluxe 538_lite jhk",34
+"voteshare_dem_twoparty","sen-sp",285,"GA","538_classic 538_deluxe 538_lite",1

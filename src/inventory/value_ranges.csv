@@ -1,0 +1,8 @@
+"target","class","min","max","n_values"
+"ev_won_dem","point",294.09095,352.47,402
+"ev_won_dem","quantile",137,448,1550
+"ev_won_dem","sample",184,459,5000
+"senate_seats_won_dem","quantile",47,57,855
+"voteshare_dem_twoparty","point",0,96.0902568368514,36529
+"voteshare_dem_twoparty","quantile",0.259848925,0.966501025,1509
+"voteshare_dem_twoparty","sample",0.2336,0.9719,260000

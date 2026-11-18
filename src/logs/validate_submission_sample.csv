@@ -1,0 +1,8 @@
+"file","ok","failed"
+"Economist-model/2020-10-07-Economist-model.parquet",FALSE,"[1m[22mRequired task ID/output type/output type ID combinations missing.  See `missing` attribute for details."
+"FiveThirtyEight-classic/2020-09-07-FiveThirtyEight-classic.parquet",TRUE,""
+"FiveThirtyEight-deluxe/2020-09-14-FiveThirtyEight-deluxe.parquet",TRUE,""
+"FiveThirtyEight-lite/2020-10-30-FiveThirtyEight-lite.parquet",TRUE,""
+"FiveThirtyEight-pollsplus/2020-09-16-FiveThirtyEight-pollsplus.parquet",FALSE,"[1m[22mRequired task ID/output type/output type ID combinations missing.  See `missing` attribute for details."
+"JHK-model/2020-08-11-JHK-model.parquet",TRUE,""
+"ProgressCampaign-model/2020-10-29-ProgressCampaign-model.parquet",TRUE,""

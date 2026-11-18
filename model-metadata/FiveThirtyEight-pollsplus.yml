@@ -1,0 +1,17 @@
+team_name: FiveThirtyEight
+team_abbr: FiveThirtyEight
+model_name: FiveThirtyEight, polls-plus (national/state-level presidential)
+model_abbr: pollsplus
+description: FiveThirtyEight's polls-plus model used for forecasting national and
+  state-level presidential election targets.
+model_contributors: The team at FiveThirtyEight (https://projects.fivethirtyeight.com/2020-election-forecast/)
+website_url: https://projects.fivethirtyeight.com/2020-election-forecast/
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 429
+  abbreviation: 538_pp
+  url: https://zoltardata.com/model/429
+  license: cc-by-4.0
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    FiveThirtyEight does not maintain the data here.

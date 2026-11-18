@@ -1,0 +1,17 @@
+team_name: FiveThirtyEight
+team_abbr: FiveThirtyEight
+model_name: FiveThirtyEight, Lite (national/state-level senatorial)
+model_abbr: lite
+description: FiveThirtyEight's Lite model for forecasting national/state-level senatorial
+  election targets. This model is based solely on polling data.
+model_contributors: The team at FiveThirtyEight (https://projects.fivethirtyeight.com/2020-election-forecast/senate/)
+website_url: https://projects.fivethirtyeight.com/2020-election-forecast/senate/
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 430
+  abbreviation: 538_lite
+  url: https://zoltardata.com/model/430
+  license: cc-by-4.0
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    FiveThirtyEight does not maintain the data here.

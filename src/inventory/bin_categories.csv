@@ -1,0 +1,8 @@
+"target","cat","n_values","models"
+"ec_win_dem","Dem win",650,"538_pp economist jhk"
+"ec_win_dem","Rep win",650,"538_pp economist jhk"
+"ec_win_dem","tie",421,"538_pp economist jhk"
+"popvote_win_dem","false",35479,"538_classic 538_deluxe 538_lite 538_pp economist jhk ourprogress"
+"popvote_win_dem","true",35642,"538_classic 538_deluxe 538_lite 538_pp economist jhk ourprogress"
+"senate_win_dem","false",380,"538_classic 538_deluxe 538_lite jhk"
+"senate_win_dem","true",380,"538_classic 538_deluxe 538_lite jhk"

@@ -1,0 +1,8 @@
+"model_abbr","point_case","point_output_type","n_forecasts"
+"538_classic","no_q50","mean",95
+"538_deluxe","no_q50","mean",95
+"538_lite","no_q50","mean",95
+"538_pp","no_q50","mean",155
+"economist","none",,248
+"jhk","no_q50","mean",248
+"ourprogress","no_q50","mean",9

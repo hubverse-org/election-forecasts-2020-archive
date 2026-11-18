@@ -1,0 +1,19 @@
+team_name: The Economist
+team_abbr: Economist
+model_name: The Economist
+model_abbr: model
+description: The Economist's model that forecasts both presidential and senatorial
+  elections. See (https://projects.economist.com/us-2020-forecast/president/how-this-works)
+  for their methodology and (https://github.com/TheEconomist/us-potus-model) for their
+  source code.
+model_contributors: The 2020 election forecast team at The Economist (https://projects.economist.com/us-2020-forecast/)
+website_url: https://projects.economist.com/us-2020-forecast/
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 433
+  abbreviation: economist
+  url: https://zoltardata.com/model/433
+  license: cc-by-4.0
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    The Economist does not maintain the data here.

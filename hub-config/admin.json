@@ -1,0 +1,26 @@
+{
+  "schema_version": "https://raw.githubusercontent.com/hubverse-org/schemas/main/v6.0.0/admin-schema.json",
+  "name": "Election Forecasts 2020 Archive",
+  "maintainer": "Reich Lab",
+  "contact": {
+    "name": "Nicholas Reich",
+    "email": "nick@umass.edu"
+  },
+  "repository": {
+    "host": "github",
+    "owner": "hubverse-org",
+    "name": "election-forecasts-2020-archive"
+  },
+  "file_format": [
+    "parquet"
+  ],
+  "timezone": "US/Eastern",
+  "cloud": {
+    "enabled": false,
+    "host": {
+      "name": "aws",
+      "storage_service": "s3",
+      "storage_location": "election-forecasts-2020-archive"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schema for Election Forecasts 2020 Archive model metadata",
+  "description": "Model metadata for forecasts migrated from Zoltar project 218 (https://zoltardata.com/project/218).",
+  "type": "object",
+  "properties": {
+    "team_name": {
+      "description": "Name of the team that made the forecasts",
+      "type": "string"
+    },
+    "team_abbr": {
+      "description": "Abbreviated team name",
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_+]+$",
+      "maxLength": 24
+    },
+    "model_name": {
+      "description": "Name of the model",
+      "type": "string"
+    },
+    "model_abbr": {
+      "description": "Abbreviated model name",
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_+]+$",
+      "maxLength": 16
+    },
+    "description": {
+      "description": "Description of the model, from Zoltar",
+      "type": "string"
+    },
+    "model_contributors": {
+      "description": "Contributors as listed in Zoltar",
+      "type": "string"
+    },
+    "website_url": {
+      "description": "Public website for the forecasts",
+      "type": "string",
+      "format": "uri"
+    },
+    "license": {
+      "description": "License under which this hub publishes the forecast data",
+      "type": "string"
+    },
+    "citation": {
+      "description": "Citation for the model",
+      "type": "string"
+    },
+    "methods": {
+      "description": "Short description of methods",
+      "type": "string"
+    },
+    "zoltar": {
+      "description": "Provenance in Zoltar",
+      "type": "object",
+      "properties": {
+        "project_id": {
+          "type": "integer"
+        },
+        "model_id": {
+          "type": "integer"
+        },
+        "abbreviation": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "license": {
+          "type": "string",
+          "description": "License listed for the model in Zoltar"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "team_name",
+    "team_abbr",
+    "model_name",
+    "model_abbr",
+    "description",
+    "license",
+    "zoltar"
+  ]
+}

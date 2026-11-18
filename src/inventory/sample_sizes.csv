@@ -1,0 +1,5 @@
+"model_abbr","target","max_samples"
+"economist","ec_win_dem",1000
+"economist","ev_won_dem",1000
+"economist","popvote_win_dem",1000
+"economist","voteshare_dem_twoparty",1000

@@ -1,0 +1,8 @@
+"model_abbr","forecasts","values_rescaled","pmf_sets_renormalised","files_with_renormalised_pmf","pmf_max_deviation","pmf_sets_too_far_from_1","pmf_zero_rows_added","files_with_zero_rows","pmf_sets_not_filled","values_out_of_bounds"
+"538_classic",95,0,18,14,2.5e-05,0,1,1,0,0
+"538_deluxe",95,0,11,8,2.5e-05,0,3,3,0,0
+"538_lite",95,0,16,15,2.5e-05,0,0,0,0,0
+"538_pp",155,8835,0,0,2.22e-16,0,131,129,0,0
+"economist",248,0,1,1,0.001,0,101,5,0,0
+"jhk",248,17215,2994,217,1e-04,0,1956,248,0,0
+"ourprogress",9,504,0,0,0,0,0,0,0,0

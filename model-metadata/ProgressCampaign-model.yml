@@ -1,0 +1,16 @@
+team_name: The Progress Campaign
+team_abbr: ProgressCampaign
+model_name: The Progress Campaign
+model_abbr: model
+description: The Progress Campaign's model for forecasting presidential elections.
+model_contributors: The Progress Campaign
+website_url: https://www.ourprogress.org/forecast
+license: cc-by-4.0
+zoltar:
+  project_id: 218
+  model_id: 435
+  abbreviation: ourprogress
+  url: https://zoltardata.com/model/435
+  license: other
+  notes: This model is maintained by a team member at Reich Lab (https://reichlab.io).
+    The Progress Campaign does not maintain the data here.
