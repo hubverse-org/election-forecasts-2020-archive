@@ -65,7 +65,7 @@ The unmodified Zoltar export this hub was built from is archived on Zenodo at ht
 
 ## Access
 
-Once cloud storage is enabled:
+The hub is also on the hubverse S3 storage:
 
 ```r
 library(hubData)

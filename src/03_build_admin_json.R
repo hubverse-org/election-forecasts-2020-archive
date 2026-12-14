@@ -15,7 +15,7 @@ suppressPackageStartupMessages({
 source(here::here("src", "settings.R"))
 options(hubAdmin.schema_version = SCHEMA_VERSION)
 
-CLOUD_ENABLED <- FALSE
+CLOUD_ENABLED <- TRUE  # bucket created by hubverse-infrastructure PR #137
 
 admin <- list(
   schema_version = sprintf(
