@@ -1,5 +1,7 @@
 # Election Forecasts 2020 Archive
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25205972.svg)](https://doi.org/10.5281/zenodo.25205972)
+
 Forecasts of the 2020 US presidential and Senate elections from FiveThirtyEight, The Economist, JHK Forecasts and The Progress Campaign, in hubverse format. The Reich Lab collected them in [Zoltar project 218](https://zoltardata.com/project/218) between March and November 2020. Zoltar is being retired, and this repository is now the archive of that project.
 
 The data was downloaded from Zoltar on 2026-10-27. The original files the forecasts were loaded from in 2020 no longer exist, so Zoltar was the only source.
@@ -56,6 +58,10 @@ See `src/README.md` for the mapping rules. In short, quantiles stay quantiles, b
 Three things are as the models submitted them. The FiveThirtyEight Senate models give a vote share of 0 for Arkansas, where no Democrat ran in 2020. Forecast dates are the dates the forecasts refer to, while Zoltar received most of them in batches in late October 2020. Point predictions are labelled `mean` because Zoltar did not record which statistic they are.
 
 Known validation issues are listed in `docs/known-validation-issues.md`.
+
+## Raw Zoltar data
+
+The unmodified Zoltar export this hub was built from is archived on Zenodo at https://doi.org/10.5281/zenodo.25205972. It holds every forecast as Zoltar stored it, before the conversion described above.
 
 ## Access
 
