@@ -1,0 +1,87 @@
+state,fec_district,candidate,party,general_votes,ge_runoff_votes,ge_winner
+AL,S,"Tuberville, Tommy",R,1392076,,W
+AL,S,"Jones, Doug",D,920478,,
+AK,S,"Sullivan, Dan",R,191112,,W
+AK,S,"Gross, Al",N(D)/D,146068,,
+AZ,S,"Kelly, Mark",D,1716467,,W
+AZ,S,"McSally, Martha",R,1637661,,
+AR,S,"Cotton, Tom",R,793871,,W
+CO,S,"Hickenlooper, John W.",D,1731114,,W
+CO,S,"Gardner, Cory",R,1429492,,
+DE,S,"Coons, Christopher A.",D,291804,,W
+DE,S,"Witzke, Lauren",R,186054,,
+GA,S-FULL TERM,"Ossoff, Jon",D,2374519,2269923,W
+GA,S-FULL TERM,"Perdue, David A.",R,2462617,2214979,
+GA,S-UNEXPIRED TERM,"Warnock, Raphael",D,1617035,2289113,W
+GA,S-UNEXPIRED TERM,"Loeffler, Kelly",R,1273214,2195841,
+GA,S-UNEXPIRED TERM,"Collins, Doug",R,980454,,
+GA,S-UNEXPIRED TERM,"Jackson, Deborah",D,324118,,
+GA,S-UNEXPIRED TERM,"Lieberman, Matt",D,136021,,
+GA,S-UNEXPIRED TERM,"Johnson-Shealey, Tamara",D,106767,,
+GA,S-UNEXPIRED TERM,"James, Jamesia",D,94406,,
+GA,S-UNEXPIRED TERM,"Grayson, Derrick E.",R,51592,,
+GA,S-UNEXPIRED TERM,"Slade, Joy Felicia",D,44945,,
+GA,S-UNEXPIRED TERM,"Jackson, Annette Davis",R,44335,,
+GA,S-UNEXPIRED TERM,"Taylor, Kandiss",R,40349,,
+GA,S-UNEXPIRED TERM,"Johnson, A. Wayne",R,36176,,
+GA,S-UNEXPIRED TERM,"Winfield, Richard Dien",D,28687,,
+GA,S-UNEXPIRED TERM,"Tarver, Ed",D,26333,,
+ID,S,"Risch, Jim",R,538446,,W
+ID,S,"Jordan, Paulette",D,285864,,
+IL,S,"Durbin, Richard J.",D,3278930,,W
+IL,S,"Curran, Mark C., Jr.",R,2319870,,
+IA,S,"Ernst, Joni",R,864997,,W
+IA,S,"Greenfield, Theresa",D,754859,,
+KS,S,"Marshall, Roger",R,727962,,W
+KS,S,"Bollier, Barbara",D,571530,,
+KY,S,"McConnell, Mitch",R,1233315,,W
+KY,S,"McGrath, Amy",D,816257,,
+LA,S,"Cassidy, ""Bill""",R,1228908,,W
+LA,S,"Perkins, Adrian",D,394049,,
+LA,S,"Edwards, Derrick ""Champ""",D,229814,,
+LA,S,"Pierce, Antoine",D,55710,,
+LA,S,"Murphy, Dustin",R,38383,,
+LA,S,"Knight, David Drew",D,36962,,
+LA,S,"Wenstrup, Peter",D,14454,,
+ME,S,"Collins, Susan Margaret",R,417645,,W
+ME,S,"Gideon, Sara I.",D,347223,,
+MA,S,"Markey, Edward J.",D,2357809,,W
+MA,S,"O'Connor, Kevin J.",R,1177765,,
+MI,S,"Peters, Gary",D,2734568,,W
+MI,S,"James, John",R,2642233,,
+MN,S,"Smith, Tina",DFL,1566522,,W
+MN,S,"Lewis, Jason",R,1398145,,
+MS,S,"Hyde-Smith, Cindy",R,709511,,W
+MS,S,"Espy, Mike",D,578691,,
+MT,S,"Daines, Steve",R,333174,,W
+MT,S,"Bullock, Steve",D,272463,,
+NE,S,"Sasse, Ben",R,583507,,W
+NE,S,"Janicek, Chris",D,227191,,
+NH,S,"Shaheen, Jeanne",D,450778,,W
+NH,S,"Messner, Corky",R,326229,,
+NJ,S,"Booker, Cory",D,2541239,,W
+NJ,S,"Mehta, Rikin ""Rik""",R,1817091,,
+NM,S,"Lujan, Ben R.",D,474483,,W
+NM,S,"Ronchetti, Mark V.",R,418483,,
+NC,S,"Tilllis, Thom",R,2665598,,W
+NC,S,"Cunningham, Cal",D,2569965,,
+OK,S,"Inhofe, Jim",R,979140,,W
+OK,S,"Broyles, Abby",D,509763,,
+OR,S,"Merkley, Jeff",DEM/IP/WF,1321047,,W
+OR,S,"Perkins, Joe Rae",R,912814,,
+RI,S,"Reed, John F.",D,328574,,W
+RI,S,"Waters, Allen R.",R,164855,,
+SC,S,"Graham, Lindsey",R,1369137,,W
+SC,S,"Harrison, Jaime",D,1110828,,
+SD,S,"Rounds, Mike",R,276232,,W
+SD,S,"Ahlers, Dan",D,143987,,
+TN,S,"Hagerty, Bill",R,1840926,,W
+TN,S,"Bradshaw, Marquita",D,1040691,,
+TX,S,"Cornyn, John",R,5962983,,W
+TX,S,"Hegar, Mary ""MJ""",D,4888764,,
+VA,S,"Warner, Mark R.",D,2466500,,W
+VA,S,"Gade, Daniel M.",R,1934199,,
+WV,S,"Capito, Shelley Moore",R,547454,,W
+WV,S,"Swearengin, Paula Jean",D,210309,,
+WY,S,"Lummis, Cynthia M.",R,198100,,W
+WY,S,"David, Merav Ben",D,73766,,

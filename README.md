@@ -13,6 +13,7 @@ The data was downloaded from Zoltar on 2026-10-27. The original files the foreca
 | `model-output/` | One parquet file per model and forecast date, `<model_id>/<forecast_date>-<model_id>.parquet` |
 | `model-metadata/` | One YAML file per model, from the Zoltar model records |
 | `hub-config/` | `tasks.json`, `admin.json` and the model metadata schema |
+| `target-data/` | `oracle-output.csv`, the results of the 2020 elections |
 | `src/` | The scripts that built this hub from Zoltar, and their logs |
 
 Seven models, 945 forecasts, daily forecast dates from 2020-03-01 to 2020-11-03.
@@ -44,7 +45,9 @@ At state level, `popvote_win_dem` means the Democratic candidate wins that state
 
 Coverage differs by model. The Economist has national forecasts every day and state forecasts, with 1,000 joint simulation draws, for five dates from 2020-10-29 to 2020-11-03. FiveThirtyEight polls-plus and The Progress Campaign cover the presidential race by state. The three FiveThirtyEight Senate models cover the Senate. JHK covers the presidential race throughout and the Senate from August.
 
-There is no target data. Results of the 2020 elections may be added later.
+## Target data
+
+`target-data/oracle-output.csv` has the certified 2020 results for every target, from the Federal Election Commission and, for the Maine and Nebraska districts, the states' Certificates of Ascertainment. Winners are the eventual winners, so both Georgia Senate seats use the January 2021 runoffs. Vote shares are from the November 3 election. See `docs/target-data.md` for the sources and every decision made.
 
 ## Conversion from Zoltar
 

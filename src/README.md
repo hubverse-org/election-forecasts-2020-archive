@@ -11,6 +11,7 @@ These scripts build this hub from Zoltar project 218 (Election Forecasts). They 
 | 4 | `04_build_model_metadata.R` | snapshot, hubAdmin, hubValidations | `hub-config/model-metadata-schema.json`, `model-metadata/*.yml` |
 | 5 | `05_convert_forecasts.R` | snapshot, step 1, arrow | `model-output/<model_id>/<date>-<model_id>.parquet`, `src/logs/` |
 | 6 | `06_validate.R [--hubval=7]` | steps 2 to 5 | `src/logs/` validation, reconciliation and spot-check files |
+| 7 | `07_build_target_data.R` | `src/raw/`, step 2 | `target-data/oracle-output.csv`, `src/logs/target_data_detail.csv` |
 
 Review the inventory (`src/inventory/INVENTORY.md`) with the team after step 1 and before step 2.
 
@@ -48,8 +49,11 @@ These are set in `settings.R` and applied by `convert_forecast()`, which steps 0
 
 The official validator (`06_validate.R --hubval=N`) fails files that lack some of the quantile levels listed in `tasks.json`, because schema v6 requires the full list once an output type is present. In this hub that affects the 403 files whose electoral-vote quantiles use different levels (The Economist 0.05, 0.4, 0.5, 0.6, 0.95; FiveThirtyEight polls-plus 0.1, 0.9). The archive validator reports these as information. See `docs/known-validation-issues.md`.
 
+## Target data
+
+Step 7 builds the oracle output from certified results in `src/raw/` (sources in `src/raw/README.md`). The rules are in `docs/target-data.md`.
+
 ## Open questions
 
 - Licensing. Zoltar lists FiveThirtyEight and The Economist forecasts as CC BY 4.0, and JHK and The Progress Campaign as "Other License".
 - Whether to keep the raw Zoltar data after the hub is built, and where.
-- Target data (2020 results). Not included for now.
